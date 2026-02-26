@@ -1,0 +1,182 @@
+/* =========================
+   eHunting / Brochure Theme
+   Botpress Webchat (v1)
+   ========================= */
+
+:root{
+  --eh-bg: #050505;
+  --eh-panel: rgba(10,10,10,.92);
+  --eh-border: rgba(255,255,255,.10);
+  --eh-text: rgba(255,255,255,.92);
+  --eh-muted: rgba(255,255,255,.70);
+
+  --eh-cyan: #22d3ee;     /* similar a text-cyan-400 */
+  --eh-orange: #f97316;   /* similar a orange-500 */
+  --eh-orange-600: #ea580c;
+  --eh-shadow: 0 20px 60px rgba(0,0,0,.60);
+
+  --eh-radius: 18px;
+  --eh-radius-sm: 14px;
+  --eh-font: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji";
+}
+
+/* Contenedor / ventana */
+.bpw-layout,
+.bpw-chat-container{
+  font-family: var(--eh-font) !important;
+}
+
+.bpw-layout{
+  border-radius: var(--eh-radius) !important;
+  border: 1px solid var(--eh-border) !important;
+  background: var(--eh-panel) !important;
+  box-shadow: var(--eh-shadow) !important;
+  overflow: hidden !important;
+  backdrop-filter: blur(10px);
+}
+
+/* Header */
+.bpw-header{
+  background: linear-gradient(135deg, rgba(249,115,22,.18), rgba(34,211,238,.14)) !important;
+  border-bottom: 1px solid var(--eh-border) !important;
+}
+
+.bpw-header-title,
+.bpw-header-name{
+  color: var(--eh-text) !important;
+  font-weight: 600 !important;
+  letter-spacing: .2px;
+}
+
+.bpw-header-subtitle,
+.bpw-bot-description{
+  color: var(--eh-muted) !important;
+}
+
+/* Bot avatar (si aplica) */
+.bpw-bot-avatar img,
+.bpw-bot-avatar svg{
+  border-radius: 999px !important;
+  border: 1px solid rgba(34,211,238,.35) !important;
+}
+
+/* Área de mensajes */
+.bpw-msg-list{
+  background:
+    radial-gradient(600px 400px at 20% 10%, rgba(34,211,238,.08), transparent 60%),
+    radial-gradient(600px 400px at 80% 30%, rgba(249,115,22,.07), transparent 55%),
+    var(--eh-bg) !important;
+}
+
+/* Burbujas (bot) */
+.bpw-from-bot .bpw-chat-bubble,
+.bpw-from-bot .bpw-message-content{
+  background: rgba(255,255,255,.06) !important;
+  border: 1px solid rgba(255,255,255,.08) !important;
+  color: var(--eh-text) !important;
+  border-radius: var(--eh-radius-sm) !important;
+  box-shadow: 0 8px 24px rgba(0,0,0,.25);
+}
+
+/* Burbujas (usuario) */
+.bpw-from-user .bpw-chat-bubble,
+.bpw-from-user .bpw-message-content{
+  background: linear-gradient(135deg, rgba(249,115,22,.92), rgba(234,88,12,.92)) !important;
+  color: #fff !important;
+  border-radius: var(--eh-radius-sm) !important;
+  box-shadow: 0 10px 28px rgba(249,115,22,.18);
+}
+
+/* Links en mensajes */
+.bpw-message-content a{
+  color: var(--eh-cyan) !important;
+  text-decoration: none !important;
+  border-bottom: 1px solid rgba(34,211,238,.35);
+}
+.bpw-message-content a:hover{
+  border-bottom-color: rgba(34,211,238,.70);
+}
+
+/* Composer (barra de escribir) */
+.bpw-composer{
+  background: rgba(10,10,10,.92) !important;
+  border-top: 1px solid var(--eh-border) !important;
+}
+
+.bpw-composer textarea,
+.bpw-composer input{
+  color: var(--eh-text) !important;
+  background: rgba(255,255,255,.06) !important;
+  border: 1px solid rgba(255,255,255,.10) !important;
+  border-radius: 999px !important;
+  padding: 12px 14px !important;
+}
+
+.bpw-composer textarea::placeholder,
+.bpw-composer input::placeholder{
+  color: rgba(255,255,255,.55) !important;
+}
+
+/* Botón enviar */
+.bpw-send-button,
+.bpw-send-button svg{
+  color: #fff !important;
+}
+.bpw-send-button{
+  background: rgba(34,211,238,.16) !important;
+  border: 1px solid rgba(34,211,238,.28) !important;
+  border-radius: 999px !important;
+  transition: transform .15s ease, background .15s ease, border-color .15s ease;
+}
+.bpw-send-button:hover{
+  background: rgba(34,211,238,.22) !important;
+  border-color: rgba(34,211,238,.45) !important;
+  transform: translateY(-1px);
+}
+
+/* Quick replies / botones */
+.bpw-button,
+.bpw-quick-reply{
+  background: rgba(34,211,238,.10) !important;
+  border: 1px solid rgba(34,211,238,.25) !important;
+  color: var(--eh-text) !important;
+  border-radius: 999px !important;
+}
+.bpw-button:hover,
+.bpw-quick-reply:hover{
+  background: rgba(34,211,238,.16) !important;
+  border-color: rgba(34,211,238,.40) !important;
+}
+
+/* Launcher (el botón flotante del chat) */
+.bpw-widget-btn,
+.bpw-launcher{
+  border-radius: 999px !important;
+  background: linear-gradient(135deg, var(--eh-orange), var(--eh-orange-600)) !important;
+  box-shadow: 0 18px 40px rgba(249,115,22,.25) !important;
+  border: 1px solid rgba(255,255,255,.14) !important;
+}
+.bpw-widget-btn:hover,
+.bpw-launcher:hover{
+  filter: brightness(1.05);
+  transform: translateY(-1px);
+}
+
+/* Scrollbar (si aplica) */
+.bpw-msg-list::-webkit-scrollbar{
+  width: 10px;
+}
+.bpw-msg-list::-webkit-scrollbar-thumb{
+  background: rgba(255,255,255,.12);
+  border-radius: 999px;
+}
+.bpw-msg-list::-webkit-scrollbar-thumb:hover{
+  background: rgba(255,255,255,.18);
+}
+
+/* En móviles: que no se coma media pantalla */
+@media (max-width: 480px){
+  .bpw-layout{
+    border-radius: 14px !important;
+  }
+}
